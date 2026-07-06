@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Oswald";
+  src: url('./asset/Oswald.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url('./asset/Nunito.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url('./asset/Montserrat.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, h3{
+  text-transform: capitalize;
+  color: #fff;
+}
+
+h4{
+  text-transform: capitalize;
+  color: #fff;
+}
+
+button{
+  font-weight: 700;
+ transition: transform 0.1s ease-in-out;
+ cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+p, h1, h2, h3{
+  color: #fff;
+}
