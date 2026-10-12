@@ -1,3 +1,16 @@
+process.on('uncaughtException', (error) => {
+  if (
+    error?.code === 'EADDRNOTAVAIL' &&
+    error?.message?.includes('setMulticastInterface')
+  ) {
+    console.log('Ignored Bonjour network interface error:', error.message);
+    return;
+  }
+
+  // Keep other unexpected errors visible
+  throw error;
+});
+
 const { app, BrowserWindow, Notification, Menu, screen, ipcMain, dialog, Tray } = require('electron');
 const path = require('path');
 const bonjour = require('bonjour')();
